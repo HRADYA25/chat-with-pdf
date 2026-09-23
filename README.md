@@ -1,115 +1,80 @@
-# AI SaaS Challenge Event - 5 Day Challenge
+# 📄 Chat with PDF
 
-Welcome to the AI SaaS Challenge! All the details you need to get started and participate in the challenge are below. Let's get ready to elevate our skills and build something amazing together!
+> **Your Interactive Document Companion.** Transform static PDFs into dynamic conversations and boost your productivity.
 
-## Getting Started
+[![Live Demo](https://img.shields.io/badge/demo-live%20app-blue.svg)](https://chat-with-pdf-three-wine.vercel.app/)
+[![Vercel App](https://img.shields.io/badge/Deployed_on-Vercel-black.svg?logo=vercel)](https://chat-with-pdf-three-wine.vercel.app/)
 
-1️⃣ **Sign Up**: If you haven't already, sign up for the AI SaaS Challenge here: [AI SaaS Challenge Sign Up](https://www.papareact.com/challenge)
+## 🚀 About The Project
 
-2️⃣ **Clerk Account Setup**: Set up your Clerk account using our special link: [Clerk Setup](https://go.clerk.com/sonny). If you already have a Clerk account, please still click through our link and access the dashboard to complete this step.
+**Chat with PDF** is an AI-powered web application that allows users to upload PDF documents and interact with them using natural language. Whether you need to summarize long reports, extract specific data points, or just ask questions about the content, this tool acts as your personal document assistant. 
 
-3️⃣ **Grand Finale Sign Up**: Secure your spot for the grand finale event here: [Grand Finale Sign Up](https://crowdcast.io/c/sonny)
+The application is built with a focus on speed, seamless user experience, and intelligent chat context memorization.
 
-4️⃣ **Challenge Details**: Find the complete blueprint, schedule, prizes, points system, and other information about the AI SaaS Challenge here: [Challenge Details](https://www.skool.com/universityofcode/classroom/63e22c85?md=dea741f6f4d84718a17b2fa16c5da407)
+## ✨ Key Features
 
-## Schedule: July 23rd (Tuesday) - July 27th (Saturday)
+*   **💬 Interactive Conversations:** Upload any PDF and chat directly with its content to get summaries and answers.
+*   **⚡ Blazing Fast Responses:** Get instant answers to your queries without digging through pages of text.
+*   **🧠 Chat Context Memorization:** The intelligent chatbot remembers previous interactions within the session for a seamless conversational flow.
+*   **📖 Integrated PDF Viewer:** Read and interact with your documents side-by-side using the intuitive built-in viewer.
+*   **☁️ Secure Cloud Storage:** Documents are safely backed up and easily accessible across sessions.
+*   **📱 Fully Responsive:** Optimized for all devices—access your documents on desktop, tablet, or smartphone.
 
-### Daily Agenda
+## 🛠️ Tech Stack
 
-**Day 1️⃣ | July 23rd**: [Watch Live](https://youtube.com/live/z0ZE6lnhdns)
-- Introduction to the Challenge
-- Setting up your Clerk account
-- Free Digital Portfolio / Resume Starter Pack v4.
-- 📝 [Day 1 Homework Submission](https://www.papareact.com/saas-challenge-day-1-homework)
+*   **Frontend:** [Next.js](https://nextjs.org/) / React, Tailwind CSS *(Update if different)*
+*   **Deployment:** [Vercel](https://vercel.com/)
+*   **AI / LLM:** [e.g., OpenAI API / LangChain / Gemini] *(Add your AI integration here)*
+*   **Database / Storage:** [e.g., Pinecone / Supabase / AWS S3] *(Add your storage solution here)*
 
-**Day 2️⃣ | July 24th**: [Watch Live](https://www.papareact.com/viewing-room-saas-day-2)
-- Building a Beautiful Landing Page
-- Implementing Clerk Authentication & Middleware
-- Building a Functional Dashboard using Shadcn & the Header
-- Implementing Upload Functionality with React-Dropzone
-- Deploying the Build to Vercel
-- Featuring the Best Portfolio Submissions from Day 1
-- 📝 [Day 2 Homework Submission](https://www.papareact.com/saas-challenge-day-2-homework)
+## getting Started
 
-**Day 3️⃣ | July 25th**: [Watch Live](https://www.papareact.com/viewing-room-saas-day-3)
-- Setting Up Firebase Storage & Firestore
-- Implementing PDF Rendering to View PDFs
-- Implementing Chat Functionality with Pinecone, Langchain & OpenAI Integration
-- Implementing My Documents Functionality on the Dashboard
-- Deploying the Build to Vercel
-- Featuring the Best App Deployments from Day 2
-- 📝 [Day 3 Homework Submission](https://www.papareact.com/saas-challenge-day-3-homework)
+To get a local copy up and running, follow these simple steps.
 
-**Day 4️⃣ | July 26th**: [Watch Live](https://www.papareact.com/viewing-room-saas-day-4)
-- Implementing Stripe Checkout for Payments
-- Building a Custom Webhook to Integrate with Stripe Webhooks
-- Building a Beautiful Pricing Page
-- Limiting Functionality for Free / Pro Plans
-- Implementing Delete Document Functionality
-- Implementing Download Document Functionality
-- Deploying the Build to Vercel
-- Featuring the Best App Deployments from Day 3
-- 📝 [Day 4 Homework Submission](https://www.papareact.com/saas-challenge-day-4-homework)
+### Prerequisites
 
-**Day 5️⃣ | July 27th**: The Grand Finale
-- Secure your seat here 👉 [Grand Finale Sign Up](https://crowdcast.io/c/sonny)
+*   Node.js installed on your machine
+*   API keys for your LLM provider and database
 
-## What You'll Learn
+### Installation
 
-- How to leverage AI to stay ahead
-- How to launch your own SaaS and start generating revenue
-- How to elevate your skills & land your dream job as a full stack developer
-- The tech stack to focus on in 2024 and beyond
-- Technical skills to level up
-- My secrets to landing my dream job
+1.  Clone the repository
+    ```bash
+    git clone [https://github.com/your-username/chat-with-pdf.git](https://github.com/your-username/chat-with-pdf.git)
+    ```
+2.  Install NPM packages
+    ```bash
+    npm install
+    ```
+3.  Set up your environment variables. Create a `.env.local` file in the root directory:
+    ```env
+    OPENAI_API_KEY=your_api_key_here
+    DATABASE_URL=your_db_url_here
+    # Add any other required environment variables
+    ```
+4.  Run the development server
+    ```bash
+    npm run dev
+    ```
+5.  Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Rewards for Participation
+## 💡 Usage
 
-🎁 Show up & stick till the end to receive:
-- Complete AI SaaS App Code
-- Free Giveaways
-- Winner Reveal (Maybe it's you!)
-- Tons of surprises and a BIG surprise reveal!
+1.  Navigate to the `/dashboard` or click **Get Started**.
+2.  Drag and drop your PDF file into the upload zone.
+3.  Wait a moment for the document to be processed and embedded.
+4.  Start typing your questions in the chat interface to explore your document!
 
-## The Point System
+## 🤝 Contributing
 
-Earn points for various activities to win amazing prizes!
+Contributions are what make the open-source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
 
-1️⃣ Point: Like, Subscribe, and Comment on every YouTube Live Video
-2️⃣ Points: Tag @ssssangha on Instagram Story using #PAPAChallenge
-3️⃣ Points: Help someone who's stuck or with homework (Add screenshot proof in the AI SaaS Challenge Channel)
-4️⃣ Points: Referral Bonus when someone joins the challenge through your recommendation (Add screenshot proof in the AI SaaS Challenge Channel)
-5️⃣ Points: Submit homework each day (20 points in total if you have submitted homework daily!)
+1. Fork the Project
+2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the Branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
 
-### Extra Bonus Points
+## 📝 License
 
-🔟 Points: Implement Clerk correctly using our special link: [Clerk Setup](https://go.clerk.com/sonny)
-🔟 Points: Implement Clerk Elements successfully
-🔟 Points: If your build gets featured on any Day!
-
-## Prizes
-
-### 🥇 First Place Winner
-- LG 34'' Ultra Wide Monitor
-- Lifetime Mentorship Package worth £1000's
-- Clerk Goodies (Backpacks, Stickers, T-shirts, & more!)
-
-### 🥈 Second Place Winner
-- Keychron K2 Keyboard
-- Our Popular PAPA Platinum Package worth £600 GBP
-- Clerk Goodies (Backpacks, Stickers, T-shirts, & more!)
-
-### 🥉 Third Place Winner
-- Cotopaxi Clerk Backpack
-- PAPA GitHub Repo that contains over 50+ Full Stack App Source Codes!
-- Clerk Goodies (Backpacks, Stickers, T-shirts, & more!)
-
----
-
-Don't worry if you don't win; just show up on ALL 5 days of the challenge to receive free goodies mentioned above. This challenge is all about learning, having fun, and expanding your skills in SaaS and AI... all for FREE! 😃
-
-Get ready to conquer the AI SaaS Challenge together. Comment below if you have any questions and we will help you out! 👇
-
-I'll see you on Day 1 of the AI SaaS Challenge tomorrow. Peace PAPAFAM! ✌️
-
-[Watch Live](https://youtube.com/live/z0ZE6lnhdns)
+Distributed under the MIT License. See `LICENSE` for more information.
